@@ -22,7 +22,7 @@ h1{font-size:1.7em;margin-bottom:.2em}h2{font-size:1.2em;margin-top:1.8em;color:
 <li>Your pet, coins, outfits and progress are saved <strong>on your device</strong>.</li>
 <li>Talking to Luna (microphone, speech-to-text, her AI replies, her voice) all happens <strong>on your device</strong>. Nothing you say is sent to us or anyone else.</li>
 <li>Purchases are handled by <strong>Apple</strong>. We never see your payment details.</li>
-<li>"Play with a friend" uses our small game server, which keeps only a random player number and the play session, never names, messages, photos, voice or location.</li>
+<li>"Play with a friend" uses our small game server. It keeps a random player number and what online play needs: friends in the game, ready-made profile picks, gifts, blocked players and play sessions. It never keeps real names, messages, photos, voice or location.</li>
 </ul>
 
 <h2>What stays on your device</h2>
@@ -36,9 +36,14 @@ h1{font-size:1.7em;margin-bottom:.2em}h2{font-size:1.2em;margin-top:1.8em;color:
 <ul>
 <li>A random player number and a code that proves it is your device (stored only as a one-way hash).</li>
 <li>A short friend code that you can read out to a friend.</li>
-<li>The shared play session: which pet look and outfit each player shows, the preset stickers and activities chosen, and when the session started and ended.</li>
-<li>It does <strong>not</strong> keep names, typed text, voice, photos, contacts, email, phone numbers, location or advertising IDs. Players can only send preset stickers, not free text.</li>
-<li>Hosting: Cloudflare. Connections are encrypted (HTTPS). Deleting the game's online profile removes the player number and its codes from the server; contact us to ask for deletion.</li>
+<li>The shared play session: which pet look and outfit each player shows, where the pets are in the game world, the preset stickers and activities chosen, and when the session was last used.</li>
+<li>Friends in the game: your friends list and friend requests, kept as random player numbers.</li>
+<li>Your profile picks: a face, a color, a ready-made pet name, ready-made lines and favorite things. All are chosen from lists; nothing can be typed.</li>
+<li>Gifts friends send you until you open them, and when you last sent a friend a gift.</li>
+<li>Players you have blocked.</li>
+<li>Friendship points, and a list of the activities you finished together: which activity, when, and the other player's random number.</li>
+<li>It does <strong>not</strong> keep real names, typed text, voice, photos, your phone's contacts, email, phone numbers, location or advertising IDs. Players can only send preset stickers, not free text.</li>
+<li>Hosting: Cloudflare. Connections are encrypted (HTTPS). Deleting the game from your iPhone does not delete this server information. To ask us to delete it, contact us and include your friend code.</li>
 </ul>
 
 <h2>Optional reward videos (Google AdMob)</h2>
